@@ -3,7 +3,7 @@ using System.Management;
 using System.Runtime.InteropServices;
 using System.Threading;
 
-namespace ControlCenter
+namespace WinControlCenter
 {
     /// <summary>
     /// Built-in panels through WMI, external monitors through DDC/CI. Both are slow (tens of ms per call),

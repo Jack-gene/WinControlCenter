@@ -3,15 +3,15 @@ using System.IO;
 using System.Reflection;
 using Microsoft.Win32;
 
-namespace ControlCenter
+namespace WinControlCenter
 {
     /// <summary>Start with Windows, and whether this user has seen the first-run hints.</summary>
     static class Startup
     {
         const string RunKey = @"Software\Microsoft\Windows\CurrentVersion\Run";
         const string ApprovedKey = @"Software\Microsoft\Windows\CurrentVersion\Explorer\StartupApproved\Run";
-        const string AppKey = @"Software\ControlCenter";
-        const string Name = "ControlCenter"; // installer.iss uses the same names; Hotkey.cs shares AppKey
+        const string AppKey = @"Software\WinControlCenter";
+        const string Name = "WinControlCenter"; // installer.iss uses the same names; Hotkey.cs shares AppKey
 
         static string Command { get { return "\"" + Assembly.GetExecutingAssembly().Location + "\" --tray"; } }
 

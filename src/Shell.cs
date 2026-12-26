@@ -2,7 +2,7 @@ using System;
 using System.Diagnostics;
 using System.Runtime.InteropServices;
 
-namespace ControlCenter
+namespace WinControlCenter
 {
     /// <summary>Do Not Disturb through the shell's undocumented quiet hours object; there is no public API.</summary>
     static class DoNotDisturb

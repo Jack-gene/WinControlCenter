@@ -3,12 +3,12 @@ using System.Runtime.InteropServices;
 using System.Windows.Input;
 using Microsoft.Win32;
 
-namespace ControlCenter
+namespace WinControlCenter
 {
     /// <summary>The global shortcut that opens the panel, remembered in the registry.</summary>
     class Hotkey
     {
-        const string AppKey = @"Software\ControlCenter";
+        const string AppKey = @"Software\WinControlCenter";
         const int Default = ((int)(ModifierKeys.Control | ModifierKeys.Alt) << 16) | 'C';
         const int NoRepeat = 0x4000, Id = 1;
 

@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.Runtime.InteropServices;
 using Microsoft.Win32;
 
-namespace ControlCenter
+namespace WinControlCenter
 {
     /// <summary>
     /// Windows has no public night light API; the state is an undocumented blob in the registry that

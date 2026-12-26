@@ -2,7 +2,7 @@ using System;
 using System.Threading;
 using Windows.Foundation;
 
-namespace ControlCenter
+namespace WinControlCenter
 {
     static class WinRt
     {

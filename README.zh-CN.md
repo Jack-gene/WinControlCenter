@@ -1,4 +1,4 @@
-# 控制中心
+# Win 控制中心 · WinControlCenter
 
 [English](README.md) | 简体中文
 
@@ -22,8 +22,8 @@ Windows 11 上的 macOS 风格控制中心：毛玻璃面板，从托盘弹出�
 
 需要 Windows 11（x64），系统已自带 .NET Framework 4.8。
 
-- **安装版** `ControlCenter-Setup.exe`：装到当前用户，不需要管理员权限，带开始菜单入口、开机启动选项和卸载。
-- **免安装版** `ControlCenter-portable.zip`：解压到固定的文件夹再运行。开机启动在面板的齿轮里；挪动文件夹后，手动运行一次即可修复。删除前先关掉开机启动并退出。
+- **安装版** `WinControlCenter-Setup.exe`：装到当前用户，不需要管理员权限，带开始菜单入口、开机启动选项和卸载。
+- **免安装版** `WinControlCenter-portable.zip`：解压到固定的文件夹再运行。开机启动在面板的齿轮里；挪动文件夹后，手动运行一次即可修复。删除前先关掉开机启动并退出。
 
 **SmartScreen 提示**：程序没有代码签名，首次运行时 Windows 可能提示“Windows 已保护你的电脑”。要继续运行，点“更多信息”>“仍要运行”。不放心下载的文件，可以按下文自己编译。
 
@@ -59,10 +59,10 @@ Windows 11 上的 macOS 风格控制中心：毛玻璃面板，从托盘弹出�
 
 需要 [.NET SDK](https://dotnet.microsoft.com/download) 8 或更高版本。
 
-- `build.cmd` 生成 `bin\ControlCenter.exe`。
+- `build.cmd` 生成 `bin\WinControlCenter.exe`。
 - `release.cmd` 在 `dist` 里生成安装包和免安装 zip，还需要 Inno Setup 6：`winget install JRSoftware.InnoSetup`。
 
-版本号在 `ControlCenter.csproj`。`ControlCenter.exe --lang en` 或 `--lang zh` 可以强制指定语言。
+版本号在 `WinControlCenter.csproj`。`WinControlCenter.exe --lang en` 或 `--lang zh` 可以强制指定语言。
 
 ## 许可证
 

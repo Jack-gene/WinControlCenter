@@ -2,7 +2,7 @@ using System;
 using Windows.Media.Control;
 using Windows.Storage.Streams;
 
-namespace ControlCenter
+namespace WinControlCenter
 {
     class MediaInfo
     {

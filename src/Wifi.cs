@@ -2,7 +2,7 @@ using System;
 using System.ComponentModel;
 using System.Runtime.InteropServices;
 
-namespace ControlCenter
+namespace WinControlCenter
 {
     /// <summary>Software radio switch through wlanapi. Needs no admin rights, unlike disabling the adapter.</summary>
     static class Wifi

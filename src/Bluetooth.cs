@@ -4,7 +4,7 @@ using Windows.Devices.Bluetooth;
 using Windows.Devices.Enumeration;
 using Windows.Devices.Radios;
 
-namespace ControlCenter
+namespace WinControlCenter
 {
     /// <summary>Bluetooth radio switch (WinRT). Call off the UI thread: these block.</summary>
     static class Bluetooth

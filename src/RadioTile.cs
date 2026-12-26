@@ -4,7 +4,7 @@ using System.Threading.Tasks;
 using System.Windows.Automation;
 using System.Windows.Controls.Primitives;
 
-namespace ControlCenter
+namespace WinControlCenter
 {
     class RadioInfo
     {

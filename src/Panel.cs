@@ -17,7 +17,7 @@ using System.Windows.Media.Animation;
 using System.Windows.Media.Imaging;
 using System.Windows.Threading;
 
-namespace ControlCenter
+namespace WinControlCenter
 {
     /// <summary>The flyout itself: shows system state, and applies changes.</summary>
     class Panel

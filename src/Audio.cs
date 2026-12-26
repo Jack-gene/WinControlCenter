@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Runtime.InteropServices;
 
-namespace ControlCenter
+namespace WinControlCenter
 {
     class Output
     {

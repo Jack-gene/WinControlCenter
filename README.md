@@ -1,4 +1,4 @@
-# Control Center for Windows
+# WinControlCenter
 
 English | [简体中文](README.zh-CN.md)
 
@@ -23,8 +23,8 @@ The interface is Chinese on Chinese Windows and English everywhere else.
 
 Needs Windows 11 (x64). .NET Framework 4.8 is already part of it.
 
-- **Installer**, `ControlCenter-Setup.exe`: installs for the current user without administrator rights. Adds a Start menu entry, optional start with Windows, and an uninstaller.
-- **Portable**, `ControlCenter-portable.zip`: unzip to a permanent folder and run. "Start with Windows" is behind the gear in the panel. If you move the folder, run the app once by hand to fix that entry. Before deleting it, turn the option off and quit.
+- **Installer**, `WinControlCenter-Setup.exe`: installs for the current user without administrator rights. Adds a Start menu entry, optional start with Windows, and an uninstaller.
+- **Portable**, `WinControlCenter-portable.zip`: unzip to a permanent folder and run. "Start with Windows" is behind the gear in the panel. If you move the folder, run the app once by hand to fix that entry. Before deleting it, turn the option off and quit.
 
 **SmartScreen warning.** The app is not code-signed, so Windows may show "Windows protected your PC" on first run. To run it anyway, choose *More info* > *Run anyway*. If you would rather not trust the download, build it yourself as described below.
 
@@ -60,10 +60,10 @@ Windows has no public API for some of these switches, so a Windows update may br
 
 Needs a [.NET SDK](https://dotnet.microsoft.com/download), 8 or later.
 
-- `build.cmd` creates `bin\ControlCenter.exe`.
+- `build.cmd` creates `bin\WinControlCenter.exe`.
 - `release.cmd` creates the installer and the portable zip in `dist`. It also needs Inno Setup 6: `winget install JRSoftware.InnoSetup`.
 
-The version number is in `ControlCenter.csproj`. `ControlCenter.exe --lang en` or `--lang zh` forces a language.
+The version number is in `WinControlCenter.csproj`. `WinControlCenter.exe --lang en` or `--lang zh` forces a language.
 
 ## License
 

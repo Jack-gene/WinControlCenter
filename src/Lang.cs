@@ -1,7 +1,7 @@
 using System.Globalization;
 using System.Text.RegularExpressions;
 
-namespace ControlCenter
+namespace WinControlCenter
 {
     /// <summary>Two languages, kept side by side where they are used: Chinese on Chinese systems, English elsewhere.</summary>
     static class Lang

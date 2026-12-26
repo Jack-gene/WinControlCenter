@@ -7,7 +7,7 @@ using System.Windows;
 using System.Windows.Threading;
 using Forms = System.Windows.Forms;
 
-namespace ControlCenter
+namespace WinControlCenter
 {
     static class Program
     {
@@ -22,8 +22,8 @@ namespace ControlCenter
             int lang = Array.IndexOf(args, "--lang");
             if (lang >= 0 && lang + 1 < args.Length) Lang.Chinese = args[lang + 1] == "zh";
             bool first, quit = Array.IndexOf(args, "--quit") >= 0; // the installer uses this to close us
-            using (var quitting = new EventWaitHandle(false, EventResetMode.AutoReset, @"Local\ControlCenter.Quit"))
-            using (var show = new EventWaitHandle(false, EventResetMode.AutoReset, @"Local\ControlCenter.Show", out first))
+            using (var quitting = new EventWaitHandle(false, EventResetMode.AutoReset, @"Local\WinControlCenter.Quit"))
+            using (var show = new EventWaitHandle(false, EventResetMode.AutoReset, @"Local\WinControlCenter.Show", out first))
             {
                 if (quit)
                 {
@@ -68,7 +68,7 @@ namespace ControlCenter
         static void WaitForOthers()
         {
             using (var me = Process.GetCurrentProcess())
-                foreach (var p in Process.GetProcessesByName("ControlCenter"))
+                foreach (var p in Process.GetProcessesByName("WinControlCenter"))
                     using (p)
                         if (p.Id != me.Id && p.SessionId == me.SessionId) p.WaitForExit(5000);
         }

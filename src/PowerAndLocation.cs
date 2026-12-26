@@ -3,7 +3,7 @@ using System.Diagnostics;
 using System.Runtime.InteropServices;
 using Microsoft.Win32;
 
-namespace ControlCenter
+namespace WinControlCenter
 {
     /// <summary>Keeps the PC and the screen on. Windows drops the request by itself when the app exits.</summary>
     static class KeepAwake
